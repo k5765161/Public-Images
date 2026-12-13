@@ -4,5 +4,5 @@
 
 | 이미지 | 연결되는 페이지 |
 | --- | --- |
-| [`yerun-ent-share.png`](./yerun-ent-share.png) | [예린 엔터 홈페이지](https://k5765161.github.io/Imagine-World/) |
+| [`yerun-ent-share.png`](./yerun-ent-share.png) | [여린엔터 홈페이지](https://k5765161.github.io/Imagine-World/) |
 | [`seasons-love-radius-share.jpg`](./seasons-love-radius-share.jpg) | [〈사랑의 반경〉 작품 페이지](https://k5765161.github.io/Imagine-World/frontia/world/) |

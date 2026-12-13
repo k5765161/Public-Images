@@ -22,18 +22,18 @@
 ![Prompt Studio 소개 배너](https://raw.githubusercontent.com/k5765161/Public-Images/main/promotion/prompt-studio-banner.png)
 ```
 
-## 예린 엔터
+## 여린엔터
 
 홈페이지 소개 및 게시판 홍보.
 
 [yerun-ent-website-banner.png](https://raw.githubusercontent.com/k5765161/Public-Images/main/promotion/yerun-ent-website-banner.png)
 
 ```markdown
-![예린 엔터 소개 배너](https://raw.githubusercontent.com/k5765161/Public-Images/main/promotion/yerun-ent-website-banner.png)
+![여린엔터 소개 배너](https://raw.githubusercontent.com/k5765161/Public-Images/main/promotion/yerun-ent-website-banner.png)
 ```
 
 클릭하면 홈페이지 대문으로 이동하는 배너입니다.
 
 ```markdown
-[![예린 엔터 홈페이지 소개 배너](https://raw.githubusercontent.com/k5765161/Public-Images/main/promotion/yerun-ent-website-banner.png)](https://k5765161.github.io/Imagine-World/)
+[![여린엔터 홈페이지 소개 배너](https://raw.githubusercontent.com/k5765161/Public-Images/main/promotion/yerun-ent-website-banner.png)](https://k5765161.github.io/Imagine-World/)
 ```
