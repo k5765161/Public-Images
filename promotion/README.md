@@ -22,17 +22,25 @@
 ![Prompt Studio 소개 배너](https://raw.githubusercontent.com/k5765161/Public-Images/main/promotion/prompt-studio-banner.png)
 ```
 
-## 여린엔터
+## 여린엔터 · Yeorin Ent.
 
-프론티아의 햇살 서점과 크랙의 한밤의 서고를 두 개의 문과 종이배로 담은 홈페이지 홍보 배너입니다.
+공식 영문명이 들어간 [홈페이지 공유 이미지](../Imagine-World/share/README.md)를 사용하려면 다음 코드를 복사하세요.
+
+```markdown
+[![여린엔터 · Yeorin Ent.](https://raw.githubusercontent.com/k5765161/Public-Images/main/Imagine-World/share/yerun-ent-share.png?v=b6e23a4)](https://k5765161.github.io/Imagine-World/)
+```
+
+### 두 세계의 문 홍보 배너
+
+두 개의 문과 종이배를 담은 가로형 배너입니다. 기존 게시글의 이미지 주소를 유지합니다.
 
 [yerun-ent-website-banner.png](https://raw.githubusercontent.com/k5765161/Public-Images/main/promotion/yerun-ent-website-banner.png)
 
 ```markdown
-![여린엔터 소개 배너](https://raw.githubusercontent.com/k5765161/Public-Images/main/promotion/yerun-ent-website-banner.png)
+![여린엔터 · Yeorin Ent. 홍보 배너](https://raw.githubusercontent.com/k5765161/Public-Images/main/promotion/yerun-ent-website-banner.png)
 ```
 
-아래 마크다운을 게시글에 붙여 넣으면 배너를 눌러 여린엔터 홈페이지 대문으로 이동할 수 있습니다.
+마크다운 링크를 지원하는 곳에서는 아래 코드를 쓰면 배너를 눌러 홈페이지로 이동합니다. 크랙 피드에서는 이미지를 첨부하고 홈페이지 주소를 별도 줄에 붙여 넣으세요.
 
 ```markdown
 [![여린엔터 · 내 꿈이 시작되는 곳](https://raw.githubusercontent.com/k5765161/Public-Images/main/promotion/yerun-ent-website-banner.png)](https://k5765161.github.io/Imagine-World/)
